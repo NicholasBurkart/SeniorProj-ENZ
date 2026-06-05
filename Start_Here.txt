@@ -1,0 +1,27 @@
+Welcome to Strangi's Lab!
+
+Congratulations on taking up the role for the photonic crystal research project! Hopefully at this stage, you will get the chance to do physical experimentation based on the findings from these simulations.
+
+Background context:
+I picked up the project from Liam using the files from his GitHub (https://github.com/liammccall/EpsNearZeroSim) but struggled on where to go with it so I mostly started from scratch. I would start by going through the ReadMe.md to understand the programs that are necessary to run the code. I highlighted text that is crucial or that needs altered with where you are storing the files. I did not have the opportunity of trying the instructions myself, so hopefully it works. Once you have the Python opened, there are five main files:
+
+Final_2D -
+Currently set up to match the 2D plot. There were attempts last year to add the coloration from the 2D plots and the losses for tunability too. For the coloration, it was never a necessity and I couldn't figure out how to do it properly. After comparing the losses between COMSOL and Meep/MPB, I believe the later struggles to do it more as it has to run through each n and k value for each k point. I couldn't get it to fully compute either as we shifted to getting it working in COMSOL first. For that reason, I left my attempt at it out of the current version with Loss = False.
+
+
+Final_3D - 
+Currently just has some 3D values based on the 3D paper. Otherwise it is a bit outdated based on the changes made. Similarly to the 2D, I suspect it to be good for the lossless simulations and getting an idea of the system. The inclusion and finding the tunability will likely have to remain in COMSOL though.
+
+
+Final_Functions - 
+Includes all of the functions needed to set up and run the simulations. This incudes creating the geometry, running the simulation, and plotting it. There is also a separate function for the coloration too. Because the losses function never really made it that far, look under the Function_WithLoss file to see where I had left off.
+
+
+Tunability - 
+When shifting the Dirac Point and integrating losses, all attempted results are kept here with descriptions at the top of each cell. The major find was with the final attempt in COMSOL showing that it is with a value of ~0.2408 * a_0 to accomplish 532 nm.
+
+
+Function_WithLoss -
+An older backup of Final_Functions that includes more of the raw coding I had attempted for the project. It also inludes a Loss function that I had tried to get working with no avail.
+
+
